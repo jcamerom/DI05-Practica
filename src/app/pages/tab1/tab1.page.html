@@ -10,20 +10,51 @@
 <ion-content>
   <div #container>
     <div class="dashboard-content">
-      <div class="header">
+      <div class="seccion header">
         <h1>Dashboard</h1>
       </div>
 
-      <div class="list-container">
+      <div class="seccion charts-wrapper">
+        <div class="chart-item">
+          <strong>Bar-Chart</strong>
+          <app-bar-chart></app-bar-chart>
+        </div>
+
+        <div class="chart-item">
+          <strong>Line-Chart</strong>
+          <app-line-chart></app-line-chart>
+        </div>
+
+        <div class="chart-item">
+          <strong>Pie-Chart</strong>
+          <app-pie-chart></app-pie-chart>
+        </div>
+      </div>
+
+      <div class="seccion list-container">
         <h2>List</h2>
         <ul *ngFor="let lista of datosLista">
           <li>{{lista}}</li>
         </ul>
       </div>
-      <div class="seccion table-container">
-        <h2>Table</h2>
+
+      <div class="table-container">
+        <h2 class="seccion">Table</h2>
         <app-tablas [datosTabla]="datosTablaTab1"></app-tablas>
       </div>
+
+      <div class="seccion list-container">
+        <h2>List</h2>
+        <ul *ngFor="let lista of datosLista">
+          <li>{{lista}}</li>
+        </ul>
+      </div>
+
+      <div class="table-container">
+        <h2 class="seccion">Table</h2>
+        <app-tablas [datosTabla]="datosTablaTab1"></app-tablas>
+      </div>
+
     </div>
   </div>
 </ion-content>

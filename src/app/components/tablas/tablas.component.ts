@@ -9,6 +9,7 @@ import { Component, Input, OnInit } from '@angular/core';
 export class TablasComponent  implements OnInit {
 
   @Input() datosTabla: any[] = [];
+  
   constructor() { }
 
   ngOnInit() {}

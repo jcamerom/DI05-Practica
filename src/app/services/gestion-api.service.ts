@@ -10,7 +10,6 @@ import { RespuestaNoticias } from '../interfaces/interfaces';
 export class GestionApiService {
 
   apiKey: string = environment.apiKey;
-  apiUrl: string = environment.apiUrl;
 
   //Hacemos uso de BehaviorSubject tipo json (categoria y totalResults o undefined).
   //BehaviorSubject es un tipo especial de Observable que siempre tiene un valor actual y emite ese valor inmediatamente a los nuevos suscriptores. En este caso,
